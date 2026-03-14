@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Brugada TreeSHAP XAI"
+message: "If you use this repository package, please cite the manuscript and repository."
+type: software
+authors:
+  - family-names: "İşleyen"
+    given-names: "Hasan Burak"
+    orcid: "https://orcid.org/0000-0002-4400-9715"
+repository-code: "https://github.com/drman44/brugada-treeshap-xai"
+abstract: >
+  Submission-ready manuscript, figures, tables, and reproducibility scaffold
+  for TreeSHAP-based Brugada syndrome type 1 ECG pattern classification using
+  an XGBoost model with exploratory cross-dataset assessment on PTB-XL.
+keywords:
+  - Brugada syndrome
+  - ECG
+  - XGBoost
+  - TreeSHAP
+  - explainable AI
+license: "MIT"

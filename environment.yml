@@ -1,0 +1,16 @@
+name: brugada-treeshap-xai
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=1.26.4
+  - pandas=2.2.1
+  - scipy=1.13.0
+  - matplotlib=3.8.4
+  - scikit-learn=1.4.2
+  - xgboost=1.7.6
+  - shap=0.44.1
+  - wfdb
+  - python-docx
+  - pyyaml
+  - pip

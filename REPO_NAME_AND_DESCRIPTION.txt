@@ -1,0 +1,2 @@
+Repository name: brugada-treeshap-xai
+Description: Submission-ready manuscript, figures, tables, and reproducibility scaffold for TreeSHAP-based Brugada syndrome ECG classification.
